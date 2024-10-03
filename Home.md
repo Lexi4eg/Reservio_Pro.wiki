@@ -35,6 +35,9 @@ In the confirmation view, the frontend calls the getConfirmations API, which ret
 ## Data Analytics Pipeline
 The reservation events from the Kafka topic are consumed by a data pipeline for analytics purposes. The pipeline cleans the data and processes it in batches of 20 entries. Once processed, it generates a Matplotlib plot with the reservation date and the number of people per reservation. These plots are used to derive KPIs and other performance metrics.
 
+## Custom Logging System
+The custom logging system leverages multiple Kafka producers distributed throughout the application and a centralized Kafka consumer. This architecture allows the administrator to conveniently monitor and track all application activity in a unified console. By consolidating logs from different components into a single stream, it provides real-time insights and improves visibility across the entire system.
+
 ## Architectural Overview of Reservio_Pro
 ![Screenshot 2024-10-03 at 20 57 11](https://github.com/user-attachments/assets/3e1949f9-76b0-4ec5-a72e-535c9926cbf9)
 
